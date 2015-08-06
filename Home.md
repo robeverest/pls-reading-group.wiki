@@ -1,6 +1,6 @@
 The PLS reading group is a casual reading group run by members of UNSW's Programming Languages and Systems group. The discussions are unstructured and usually held over beer. Anyone is welcome to join us.
 
-In the past we've never really had a fixed schedule and just gathered whenever we all felt like it, but I (Rob) would like to try and make it a regular fortnightly occurence.
+In the past we've never really had a fixed schedule and just gathered whenever we all felt like it, but I (Rob) would like to try and make it a regular fortnightly occurrence.
 
 If you want to attend in 2nd semester 2015, add a row to the following table that shows your availability and we can figure out a good time from that. Also, if you have any paper suggestions, add them as well.
 
@@ -11,5 +11,6 @@ If you want to attend in 2nd semester 2015, add a row to the following table tha
 | Tim | Any time | After 11am | Any time | After 11am | Before 2pm |
 | Andrew | 11 - 2 | 10 - 3 | After 11 | - | - |
 | Zilin | Unavailable | Any time except 12-15 | Any time | Any time but not preferable | Any time |
+| Michael | Any time after 3 | 4pm-6pm | <1pm or >4pm | Any time except 11am-12pm | Any time but not preferable |
 
 ### Paper suggestions
