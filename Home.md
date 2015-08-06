@@ -8,6 +8,6 @@ If you want to attend in 2nd semester 2015, add a row to the following table tha
 | ------ | ---------------- | ------- | ----------------------------------------- | --------------- | ------- |
 | Rob    | Any time after 3 | Anytime | Anytime after 3. Could clash with FP-Syd. | Anytime after 5 | Anytime |
 | Liam  | Any time | Any time except 4-5 | Any time before 5. | Any time except 11am-12pm, 3pm-5pm. | Any time |
-
+| Tim | Any time | After 11am | Any time | After 11am | Before 2pm |
 
 ### Paper suggestions
