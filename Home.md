@@ -14,3 +14,12 @@ If you want to attend in 2nd semester 2015, add a row to the following table tha
 | Michael | Any time after 3 | 4pm-6pm | before 1pm or after 4pm | Any time except 11am-12pm | Any time but not preferable |
 
 ### Paper suggestions
+
+Functional Pearl: A Smart View on Datatypes
+http://www.fceia.unr.edu.ar/~mauro/pubs/smartviews/smartviews.pdf
+
+GADTs meet their match
+http://research.microsoft.com/en-us/um/people/simonpj/papers/pattern-matching/gadtpm.pdf
+
+Practical Principled FRP: Forget the past, change the future, FRPNow!
+http://www.cse.chalmers.se/~atze/papers/prprfrp.pdf
