@@ -29,3 +29,6 @@ http://www.cse.chalmers.se/~emax/documents/axelsson2013using.pdf
 
 Type Theory in Color
 http://www.cse.chalmers.se/~bernardy/CCCC.pdf
+
+First Order Unification by Structural Recursion
+http://strictlypositive.org/unify.ps.gz
