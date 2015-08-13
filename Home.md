@@ -23,3 +23,9 @@ http://research.microsoft.com/en-us/um/people/simonpj/papers/pattern-matching/ga
 
 Practical Principled FRP: Forget the past, change the future, FRPNow!
 http://www.cse.chalmers.se/~atze/papers/prprfrp.pdf
+
+Using Circular Programs for Higher-Order Syntax
+http://www.cse.chalmers.se/~emax/documents/axelsson2013using.pdf
+
+Type Theory in Color
+http://www.cse.chalmers.se/~bernardy/CCCC.pdf
