@@ -10,7 +10,7 @@ If you want to attend in 2nd semester 2015, add a row to the following table tha
 | Liam  | Any time | Any time except 4-5 | Any time before 5. | Any time except 11am-12pm, 3pm-5pm. | Any time |
 | Tim | Any time | After 11am | Any time | After 11am | Before 2pm |
 | Andrew | 11 - 2 | 10 - 3 | After 11 | - | - |
-| Zilin | Unavailable | Any time except 12-15 | Any time | Any time but not preferable | Any time |
+| Zilin | Unavailable | Any time except 12-16 | Any time | Any time but not preferable | Any time |
 | Michael | Any time after 3 | 4pm-6pm | before 1pm or after 4pm | Any time except 11am-12pm | Any time but not preferable |
 
 ### Paper suggestions
