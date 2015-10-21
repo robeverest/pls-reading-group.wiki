@@ -32,3 +32,6 @@ http://www.cse.chalmers.se/~bernardy/CCCC.pdf
 
 First Order Unification by Structural Recursion
 http://strictlypositive.org/unify.ps.gz
+
+How to Keep Your Neighbours In Order
+https://personal.cis.strath.ac.uk/conor.mcbride/Pivotal.pdf
