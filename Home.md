@@ -1,9 +1,9 @@
 The PLS reading group is a casual reading group run by members of UNSW's Programming Languages and Systems group. The discussions are unstructured and usually held over beer. Anyone is welcome to join us.
 
 ### 2016s1 Information ###
-For this semester we intend to hold the reading every 2 weeks as before. The Whitehouse has always worked well as a venue, so I see no reason not to keep on using it. As before we'll take it in turns picking the paper. No one really "presents" the paper as such, but whoever picks it usually starts off the discussion.
+For this semester we intend to hold the reading every 2 weeks as before. The Whitehouse has always worked well as a venue, so I (Rob) see no reason not to keep on using it. As before we'll take it in turns picking the paper. No one really "presents" the paper as such, but whoever picks it usually starts off the discussion.
 
-If everyone who wants to attend could put their availability in the following table, it would be helpful for establishing a good time to start with. Also, we're short of good paper suggestions so add them below if you know of any. Once we've got a time I'll put a tentative schedule together.
+If everyone who wants to attend could put their availability in the following table, it would be helpful for establishing a good time to start with. Also, we're short of good paper suggestions so add them below, if you know of any. Once we've got a time I'll put a tentative schedule together.
 
 |        | Monday  | Tuesday           | Wednesday         | Thursday          | Friday  |
 | ------ | ------- | ----------------- | ----------------- | ----------------- | ------- |
