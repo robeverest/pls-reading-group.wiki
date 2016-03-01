@@ -10,7 +10,7 @@ If everyone who wants to attend could put their availability in the following ta
 | Rob    | After 3 | After the meeting | Before 2, after 4 | Before 1, after 3 | Anytime |
 | Liam   | Anytime | After the meeting | After 2 | after 4 (but i'll be tired) | Anytime |
 | Amos   |         |                   |                   |                   |         |
-| Zilin  |         |                   |                   |                   |         |
+| Zilin  | NA      | After the meeting | Out of 3-4        | Before 1          | Anytime |
 
 ### Paper suggestions
 
