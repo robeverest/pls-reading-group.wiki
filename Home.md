@@ -1,17 +1,16 @@
 The PLS reading group is a casual reading group run by members of UNSW's Programming Languages and Systems group. The discussions are unstructured and usually held over beer. Anyone is welcome to join us.
 
-In the past we've never really had a fixed schedule and just gathered whenever we all felt like it, but I (Rob) would like to try and make it a regular fortnightly occurrence.
+### 2016s1 Information ###
+For this semester we intend to hold the reading every 2 weeks as before. The Whitehouse has always worked well as a venue, so I see no reason not to keep on using it. As before we'll take it in turns picking the paper. No one really "presents" the paper as such, but whoever picks it usually starts off the discussion.
 
-If you want to attend in 2nd semester 2015, add a row to the following table that shows your availability and we can figure out a good time from that. Also, if you have any paper suggestions, add them as well.
+If everyone who wants to attend could put their availability in the following table, it would be helpful for establishing a good time to start with. Also, we're short of good paper suggestions so add them below if you know of any. Once we've got a time I'll put a tentative schedule together.
 
-|        | Monday           | Tuesday | Wednesday                                 | Thursday        | Friday  |
-| ------ | ---------------- | ------- | ----------------------------------------- | --------------- | ------- |
-| Rob    | Any time after 3 | Anytime | Anytime after 3. Could clash with FP-Syd. | Anytime after 5 | Anytime |
-| Liam  | Any time | Any time except 4-5 | Any time before 5. | Any time except 11am-12pm, 3pm-5pm. | Any time |
-| Tim | Any time | After 11am | Any time | After 11am | Before 2pm |
-| Andrew | 11 - 2 | 10 - 3 | After 11 | - | - |
-| Zilin | Unavailable | Any time except 12-16 | Any time | Any time but not preferable | Any time |
-| Michael | Any time after 3 | 4pm-6pm | before 1pm or after 4pm | Any time except 11am-12pm | Any time but not preferable |
+|        | Monday  | Tuesday           | Wednesday         | Thursday          | Friday  |
+| ------ | ------- | ----------------- | ----------------- | ----------------- | ------- |
+| Rob    | After 3 | After the meeting | Before 2, after 4 | Before 1, after 3 | Anytime |
+| Liam   |         |                   |                   |                   |         |
+| Amos   |         |                   |                   |                   |         |
+| Zilin  |         |                   |                   |                   |         |
 
 ### Paper suggestions
 
@@ -23,9 +22,6 @@ http://research.microsoft.com/en-us/um/people/simonpj/papers/pattern-matching/ga
 
 Practical Principled FRP: Forget the past, change the future, FRPNow!
 http://www.cse.chalmers.se/~atze/papers/prprfrp.pdf
-
-Using Circular Programs for Higher-Order Syntax
-http://www.cse.chalmers.se/~emax/documents/axelsson2013using.pdf
 
 Type Theory in Color
 http://www.cse.chalmers.se/~bernardy/CCCC.pdf
