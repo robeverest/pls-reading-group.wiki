@@ -12,6 +12,7 @@ If everyone who wants to attend could put their availability in the following ta
 | Amos   |         |                   |                   |                   |         |
 | Zilin  | NA      | After the meeting | Out of 3-4        | Before 1          | Anytime |
 | Christina| Anytime | Before 1, 4-6   | Preferably not 2-6 | Before 3         | Anytime |
+| Angus  | After 5 | Before 2, after 5 | Before 3, after 4 | Before 2, after 4 | Anytime |
 
 ### Paper suggestions
 
