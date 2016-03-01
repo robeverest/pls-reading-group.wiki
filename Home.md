@@ -8,7 +8,7 @@ If everyone who wants to attend could put their availability in the following ta
 |        | Monday  | Tuesday           | Wednesday         | Thursday          | Friday  |
 | ------ | ------- | ----------------- | ----------------- | ----------------- | ------- |
 | Rob    | After 3 | After the meeting | Before 2, after 4 | Before 1, after 3 | Anytime |
-| Liam   |         |                   |                   |                   |         |
+| Liam   | Anytime | After the meeting | After 2 | after 4 (but i'll be tired) | Anytime |
 | Amos   |         |                   |                   |                   |         |
 | Zilin  |         |                   |                   |                   |         |
 
@@ -31,3 +31,6 @@ http://strictlypositive.org/unify.ps.gz
 
 How to Keep Your Neighbours In Order
 https://personal.cis.strath.ac.uk/conor.mcbride/Pivotal.pdf
+
+Programming and Reasoning with Algebraic Effects and Dependent Types
+https://eb.host.cs.st-andrews.ac.uk/drafts/effects.pdf
