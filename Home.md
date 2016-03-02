@@ -9,7 +9,7 @@ If everyone who wants to attend could put their availability in the following ta
 | ------ | ------- | ----------------- | ----------------- | ----------------- | ------- |
 | Rob    | After 3 | After the meeting | Before 2, after 4 | Before 1, after 3 | Anytime |
 | Liam   | Anytime | After the meeting | After 2 | after 4 (but i'll be tired) | Anytime |
-| Amos   |         |                   |                   |                   |         |
+| Amos   | Anytime | Anytime           | Anytime           | Anytime           | OK      |
 | Zilin  | NA      | After the meeting | Out of 3-4        | Before 1          | Anytime |
 | Christina| Anytime | Before 1, 4-6   | Preferably not 2-6 | Before 3         | Anytime |
 | Angus  | After 5 | Before 2, after 5 | Before 3, after 4 | Before 2, after 4 | Anytime |
