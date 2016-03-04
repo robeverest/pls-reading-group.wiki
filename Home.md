@@ -37,3 +37,6 @@ https://personal.cis.strath.ac.uk/conor.mcbride/Pivotal.pdf
 
 Programming and Reasoning with Algebraic Effects and Dependent Types
 https://eb.host.cs.st-andrews.ac.uk/drafts/effects.pdf
+
+Propositions as Types (draft)
+http://homepages.inf.ed.ac.uk/wadler/papers/propositions-as-types/propositions-as-types.pdf
