@@ -1,8 +1,7 @@
 ### 2016s1 Schedule
 | When       | Where      | What                                                     |
 | ---------- | ---------- | -------------------------------------------------------- |
-| 15/03 1700 | Whitehouse | Theorems for free! Philip Wadler
-                            (http://www.mpi-sws.org/~dreyer/tor/papers/wadler.pdf)   |
+| 15/03 1700 | Whitehouse | Theorems for free! Philip Wadler (http://www.mpi-sws.org/~dreyer/tor/papers/wadler.pdf)   |
 
 
 
