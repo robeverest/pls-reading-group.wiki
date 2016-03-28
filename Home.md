@@ -40,3 +40,9 @@ https://eb.host.cs.st-andrews.ac.uk/drafts/effects.pdf
 
 Propositions as Types (draft)
 http://homepages.inf.ed.ac.uk/wadler/papers/propositions-as-types/propositions-as-types.pdf
+
+Confusion in the Church-Turing thesis
+http://arxiv.org/pdf/1410.7103v2.pdf
+
+Scalability! But at what COST? (big data, not PL)
+http://www.frankmcsherry.org/assets/COST.pdf
