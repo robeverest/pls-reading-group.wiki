@@ -2,8 +2,8 @@
 | When       | Where      | Who   | What                                                    |
 | ---------- | ---------- | ----- | ------------------------------------------------------- |
 | 15/03 1700 | Whitehouse | Rob   | Theorems for free! Philip Wadler (http://www.mpi-sws.org/~dreyer/tor/papers/wadler.pdf)   |
-| 29/03 1700 | Whitehouse | Liam  |                                                         |
-| 12/04 1700 | Whitehouse | Zilin |                                                         |
+| 29/03 1700 | Whitehouse | Liam  | Properties as Types Phil Wadler (http://homepages.inf.ed.ac.uk/wadler/papers/propositions-as-types/propositions-as-types.pdf)                                                        |
+| 12/04 1700 | Whitehouse | Zilin | Type-level Web APIs with Servant (https://www.andres-loeh.de/Servant/servant-wgp.pdf)                                                         |
 
 
 
