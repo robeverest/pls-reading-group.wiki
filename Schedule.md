@@ -4,7 +4,8 @@
 | 15/03 1700 | Whitehouse | Rob   | Theorems for free! Philip Wadler (http://www.mpi-sws.org/~dreyer/tor/papers/wadler.pdf)   |
 | 29/03 1700 | Whitehouse | Liam  | Propositions as Types. Phil Wadler (http://homepages.inf.ed.ac.uk/wadler/papers/propositions-as-types/propositions-as-types.pdf)                                                        |
 | 12/04 1700 | Whitehouse | Zilin | Type-level Web APIs with Servant (https://www.andres-loeh.de/Servant/servant-wgp.pdf)                                                         |
-
+| 26/04 1700 | Whitehouse | Angus | Scrap your boilerplate with class: extensible generic functions (http://research.microsoft.com/en-us/um/people/simonpj/papers/hmap/gmap3.pdf) |
+| 10/04 1700 | Whitehouse | Rob   | Backpack to Work: Towards Practical Mixin Linking for Haskell (http://research.microsoft.com/en-us/um/people/simonpj/papers/modules/backpack-2016.pdf) |
 
 
 
